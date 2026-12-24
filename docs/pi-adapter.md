@@ -28,9 +28,13 @@ Upstream pstack is written for Cursor. This file records how each Cursor-specifi
 | `playbooks/*` | Replaced Cursor model slugs, control skills, `agent-transcripts/` paths, `/loop`, and `AskQuestion`. Removed Cursor cloud agent wording. |
 | `arena`, `swarm`, `interrogate` | Spawn through pi's `subagent` tool. Model seats are optional and omitted by default. Worktree isolation replaces Cursor cloud environments. |
 | `show-me-your-work` | Audit reads the pi session record. Cross-model review uses a fresh `reviewer` subagent; a second model is passed only when the operator names one. |
-| `how`, `teach` | Read-only recon uses `agent: "scout"`. `teach` reads `../how/SKILL.md` and `../why/SKILL.md`. |
+| `how`, `pstack-teach` | Read-only recon uses `agent: "scout"`. `pstack-teach` reads `../how/SKILL.md` and `../why/SKILL.md`. |
 | `figure-it-out` | Todolist wording switched to a plan list. |
 | `typescript-best-practices` | Removed Cursor's `paths:` field and `disable-model-invocation` so pi selects it by description. |
+
+## Renamed to avoid collisions
+
+`tdd` and `teach` already exist in the mattpocock skill sets installed alongside this one, and pi keeps the first discovered skill of a given name. They are renamed `pstack-tdd` and `pstack-teach` here.
 
 ## Not ported
 

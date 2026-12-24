@@ -11,8 +11,8 @@
 | Mode | `poteto-mode` with `worker.md` and 17 playbooks under `playbooks/` |
 | Principles | 24 `principle-*` skills |
 | Parallel and audit | `arena`, `swarm`, `interrogate`, `show-me-your-work`, `figure-it-out` |
-| Understand and design | `how`, `why`, `teach`, `architect`, `correct`, `blast-radius` |
-| Build and verify | `tdd`, `benchmark-checklist` |
+| Understand and design | `how`, `why`, `pstack-teach`, `architect`, `correct`, `blast-radius` |
+| Build and verify | `pstack-tdd`, `benchmark-checklist` |
 | Writing | `technical-writing`, `unslop` |
 | Prompt helpers | `bro`, `in-your-own-words`, `sharpen`, `reframe` |
 | Language rules | `typescript-best-practices` |
